@@ -7,9 +7,9 @@ namespace ejercicio_prueba_tecnica.Services
     {
         private readonly AccesoDatos _accesoDatos;
 
-        public FechaMasVentasService()
+        public FechaMasVentasService(AccesoDatos accesoDatos)
         {
-            _accesoDatos = new AccesoDatos();
+            _accesoDatos = accesoDatos;
         }
 
         public DateTime ObtenerFechaConMasVentas()

@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "D:\\PROYECTOS\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7F17D243-3E3A-4A1C-87B6-5568B5D059AB}|ejercicio_prueba_tecnica.csproj|d:\\proyectos\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F17D243-3E3A-4A1C-87B6-5568B5D059AB}|ejercicio_prueba_tecnica.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F17D243-3E3A-4A1C-87B6-5568B5D059AB}|ejercicio_prueba_tecnica.csproj|d:\\proyectos\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7F17D243-3E3A-4A1C-87B6-5568B5D059AB}|ejercicio_prueba_tecnica.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7F17D243-3E3A-4A1C-87B6-5568B5D059AB}|ejercicio_prueba_tecnica.csproj|d:\\proyectos\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\services\\fechamasventasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7F17D243-3E3A-4A1C-87B6-5568B5D059AB}|ejercicio_prueba_tecnica.csproj|solutionrelative:services\\fechamasventasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7F17D243-3E3A-4A1C-87B6-5568B5D059AB}|ejercicio_prueba_tecnica.csproj|d:\\proyectos\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\data\\accesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7F17D243-3E3A-4A1C-87B6-5568B5D059AB}|ejercicio_prueba_tecnica.csproj|solutionrelative:data\\accesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7F17D243-3E3A-4A1C-87B6-5568B5D059AB}|ejercicio_prueba_tecnica.csproj|d:\\proyectos\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7F17D243-3E3A-4A1C-87B6-5568B5D059AB}|ejercicio_prueba_tecnica.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,39 +30,52 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\PROYECTOS\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\PROYECTOS\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAChAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-20T21:37:23.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\PROYECTOS\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "D:\\PROYECTOS\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-19T23:28:46.796Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "FechaMasVentasService.cs",
               "DocumentMoniker": "D:\\PROYECTOS\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\Services\\FechaMasVentasService.cs",
               "RelativeDocumentMoniker": "Services\\FechaMasVentasService.cs",
               "ToolTip": "D:\\PROYECTOS\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\Services\\FechaMasVentasService.cs",
               "RelativeToolTip": "Services\\FechaMasVentasService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-19T23:20:28.747Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "AccesoDatos.cs",
               "DocumentMoniker": "D:\\PROYECTOS\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\Data\\AccesoDatos.cs",
               "RelativeDocumentMoniker": "Data\\AccesoDatos.cs",
               "ToolTip": "D:\\PROYECTOS\\examen_tecnico_cartasur\\ejercicio_prueba_tecnica\\Data\\AccesoDatos.cs",
               "RelativeToolTip": "Data\\AccesoDatos.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAB2AAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABEAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-19T23:10:09.644Z",
               "EditorCaption": ""

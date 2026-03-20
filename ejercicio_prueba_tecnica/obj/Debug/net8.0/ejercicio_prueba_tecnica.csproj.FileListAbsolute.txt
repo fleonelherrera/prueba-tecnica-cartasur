@@ -63,3 +63,12 @@ D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\obj\Debug\net8.0\r
 D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\obj\Debug\net8.0\ejercicio_prueba_tecnica.pdb
 D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\obj\Debug\net8.0\ejercicio_prueba_tecnica.genruntimeconfig.cache
 D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\obj\Debug\net8.0\ref\ejercicio_prueba_tecnica.dll
+D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\obj\Debug\net8.0\ejercicio_prueba_tecnica.sourcelink.json
+D:\PROYECTOS\examen_tecnico_cartasur\ejercicio_prueba_tecnica\bin\Debug\net8.0\appsettings.json

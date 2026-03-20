@@ -1,14 +1,21 @@
 ﻿using System;
 using Microsoft.Data.SqlClient;
+using Microsoft.IdentityModel.Tokens;
 
 namespace ejercicio_prueba_tecnica.Data
 {
     public class AccesoDatos
     {
+        private readonly string _conecctionString;
+
+        public AccesoDatos(string conecctionString)
+        {
+            _conecctionString = conecctionString;
+        }
+
         public DateTime ObtenerFechaConMasVentas()
         {
-            // La cadena de conexion debe ir en appsettings.json, sin embargo, por una cuestion de tiempos la deje aca
-            using (SqlConnection conn = new SqlConnection("Server=localhost;Database=examen_tecnico_cartasur;TrustServerCertificate=true;Trusted_Connection=true;MultipleActiveResultSets=true"))
+            using (SqlConnection conn = new SqlConnection(_conecctionString))
             {
                 conn.Open();
 
