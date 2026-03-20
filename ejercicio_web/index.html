@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <title>Ejercicio web - prueba tecnica</title>
+   <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<h1>Agregar empleado</h1>
+
+<form id="formEmpleado">
+   <label for="nombre">Nombre: </label>
+   <input type="text" id="nombre" required>
+
+   <br>
+
+   <label for="apellido">Apellido: </label>
+   <input type="text" id="apellido" required>
+
+   <br>
+
+   <label for="estado">Estado: </label>
+   <select id="estado">
+      <option value="Activo">Activo</option>
+      <option value="Inactivo">Inactivo</option>
+   </select>
+
+   <button type="submit">Agregar</button>
+</form>
+
+<div class="container">
+
+   <div class="columna">
+      <h2>Empleados activos</h2>
+      <ul id="listaEmpActivos"></ul>
+
+      <h2>Empleados inactivos</h2>
+      <ul id="listaEmpInactivos"></ul>
+   </div>
+
+   <div class="columna">
+      <h2>Listado de empleados</h2>
+      <ul id="listaEmpleados"></ul>
+   </div>
+
+</div>
+
+<h2>Ejercicio 6 - Consumo de API</h2>
+<div id="resultadoAPI"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

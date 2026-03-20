@@ -1,0 +1,27 @@
+body {
+   padding: 20px;
+}
+
+form {
+   margin-bottom: 20px;
+}
+
+input, select, button {
+   margin: 5px;
+   padding: 5px;
+}
+
+.container {
+   display: flex;
+   gap: 40px;
+}
+
+.columna {
+   width: 50%;
+}
+
+ul {
+   border: 1px solid #ccc;
+   min-height: 150px;
+   padding: 10px;
+}
